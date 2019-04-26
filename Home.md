@@ -1,5 +1,7 @@
 Welcome to the TasteHealthy wiki!
 
+## Contribute
+
 ### [Commits linter](https://github.com/conventional-changelog/commitlint#what-is-commitlint)
 
 Scopes : 
