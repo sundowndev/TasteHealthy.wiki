@@ -81,5 +81,5 @@ Example :
 
 ```bash
 # type(scope?): subject  # scope is optional
-$ git commit -m "refactor(server): add products POST route"
+$ git commit -m "refactor(server): add products post route"
 ```
